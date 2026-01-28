@@ -2,8 +2,12 @@
 Protect (Game 01)
 
 How did your design choices improve system resilience?
+My design choices aided in keeping our resilience "medium severity" but this number still reached 70% risk which tells me its not the greatest most secure system as the score is pretty high
 
 What tradeoffs occurred between security strength, cost, and usability?
+
+Wanting to do things faster made it more costly but was regardless beneficial to the team and security. 
+Sometimes both options would have the same trade off so its better to choose which one had the better opportunity cost in the long run
 
 Record any successful or attempted breaches.
 
