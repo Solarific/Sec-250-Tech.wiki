@@ -2,8 +2,7 @@
 Protect (Game 01)
 
 **How did your design choices improve system resilience?** <br/>
->My design choices aided in keeping our resilience "medium severity" during the first mission but this number still reached 70% risk which tells me its not the greatest most secure system as the score is pretty high. I did better the second mission with a rating of 35% but a budget of 96% spent<br/><br/>
-
+>My design choices aided in keeping our resilience "medium severity" during the first mission but this number still reached 70% risk which tells me its not the greatest most secure system as the score is pretty high. I did better the second mission with a rating of 35% but a budget of 96% spent<br/>
 **What tradeoffs occurred between security strength, cost, and usability?**<br/>
 
 >Wanting to do things faster made it more costly but was regardless beneficial to the team and security. 
