@@ -38,17 +38,28 @@ Complexity made me double think how I approached each sceneraio and required me 
 Strike (Game 04)
 
 What investigative strategies helped locate the threat?
+Being able to count in binary really helps out in this threat sceneraio
 
 Did you rely on pattern recognition, source analysis, or another method?
+Ive done so many instances of counting in binary from net-150 to unix/linux programming and networkprogramming that counting on this scale is pretty easy, but pattern recognition also helps
 
 How did urgency affect your approach?
+Urgency made me fumble a bit and caused me to rush which rushing could cause potential risk factors as opposed to mitigation.
 
 Ultimate Challenge
 
 How did you integrate knowledge and tactics from Protect, Defend, Analyze, and Strike?
 
+One aspect I took from protect was to always choose the option that minimized the most ammount of risk even if it costed more, whats the point of not using up all your budget if your systems are vulnerable. The other games all helped accordingly with their topic within defend, analyze, and strike. 
+
 What was the most challenging aspect of this combined mission?
+I think defend got me caught up both times and was by far my weakest point. Its hard to discern what is regular activity and what would be considered suspicious
 
 How would you improve your strategy if you could replay?
+Definetly work on my defend for the future.
+
+
+<img width="880" height="960" alt="image" src="https://github.com/user-attachments/assets/947cd7d1-b92c-4398-abce-b51873705fa6" />
+
 
 
