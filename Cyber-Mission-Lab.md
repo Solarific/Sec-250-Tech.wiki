@@ -1,5 +1,5 @@
 
-Protect (Game 01)
+### Protect (Game 01)
 
 **How did your design choices improve system resilience?** <br/>
 >My design choices aided in keeping our resilience "medium severity" during the first mission but this number still reached 70% risk which tells me its not the greatest most secure system as the score is pretty high. I did better the second mission with a rating of 35% but a budget of 96% spent<br/>
@@ -12,7 +12,7 @@ Protect (Game 01)
 **Record any successful or attempted breaches.**<br/>
 >One attempted incident i recall was a social engineering attack that were specifically targeting commanding officers. <br/>
 
-Defend (Game 02)
+### Defend (Game 02)
 
 **What indicators helped you spot intrusions?**<br/>
 >People sending in more than what I would personally consider too many attempts. FOr example someone trying to upload a file 3 times while someone else >tried to log in 178 times is suspicious. <br/>
@@ -24,7 +24,7 @@ Defend (Game 02)
 >It was hard to defferentiate between false positives sometimes as I had a person who had 10 password reset attempts but they were still an actual >person, me denying them probably made the application feel annoying or irritating to them. False negatives occured too where I believed they were a >normal user only to allow them acess and potentially have our system breached.<br/>
 
 
-Analyze (Game 03)
+### Analyze (Game 03)
 
 **Which techniques were most helpful in decrypting or understanding messages?**<br/>
 >Being able to read parts of the already decyphered message allowed me to generate my own context  clues on what letters might go into their respective >slots. For the flagging of emails the toolboxes of when x incidents have occured or what information to look out for helped a ton. <br/>
@@ -35,7 +35,7 @@ Analyze (Game 03)
 **How did time constraints or complexity affect your decisions?**<br/>
 >Complexity made me double think how I approached each sceneraio and required me to view things with more scutiny. <br/>
 
-Strike (Game 04)
+### Strike (Game 04)
 
 **What investigative strategies helped locate the threat?**<br/>
 >Being able to count in binary really helps out in this threat sceneraio<br/>
@@ -46,7 +46,7 @@ Strike (Game 04)
 **How did urgency affect your approach?**<br/>
 >Urgency made me fumble a bit and caused me to rush which rushing could cause potential risk factors as opposed to mitigation.<br/>
 
-Ultimate Challenge
+### Ultimate Challenge
 
 **How did you integrate knowledge and tactics from Protect, Defend, Analyze, and Strike?**<br/>
 
