@@ -15,3 +15,10 @@
 * Hashes like MD5 and SHA1 are often available to users to check that a download was successful 
 * Encryption can be used to prevent people from accessing files
 
+**Different items to Access Control**
+* Network Access - Must be restricted, protected, and monitored
+* System Access - Servers, printers, or any other shared device on the network
+* Data Access - Accessing and modifying files, documents, and databases. Data should be restricted, protected, and monitored
+
+
+
