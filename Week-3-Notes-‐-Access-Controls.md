@@ -23,18 +23,10 @@
 <img width="1224" height="681" alt="image" src="https://github.com/user-attachments/assets/96e0fc5f-bbef-4cab-9a7e-8f530aeb8625" />
 
 **Access Control Strategies**
-* DAC
-**  Discretionary Access Control
-** “You specifically”
-* MAC
-* Mandatory Access Control
-* “Government said so”
-* RBAC
-* Role Based Access Control
-* “All of these jobs”
-* ABAC
-* Attribute Based Access Control
-* “Anyone doing this
+* DAC | Discretionary Access Control | “You specifically”
+* MAC | Mandatory Access Control | “Government said so”
+* RBAC | Role Based Access Control | “All of these jobs”
+* ABAC | Attribute Based Access Control | “Anyone doing this
 
 
 
