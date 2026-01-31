@@ -28,5 +28,16 @@
 * RBAC | Role Based Access Control | “All of these jobs”
 * ABAC | Attribute Based Access Control | “Anyone doing this
 
+**Tripple AAA**
+* Authentication - Process of verifying users by their profile
+* Authorization - Process of enforcing policies and access
+* Accounting - Measures resources users consume
+
+**Identity and Access Management**
+* IDAM is a framework containing processes, technologies and policies for managing digital identities & providing authentication and authorization controls ensuring data integrity
+<img width="688" height="539" alt="image" src="https://github.com/user-attachments/assets/837305fe-97fd-47d3-b7a8-e495d817f8e1" />
+
+
+
 
 
