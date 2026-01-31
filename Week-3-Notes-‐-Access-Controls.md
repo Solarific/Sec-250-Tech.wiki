@@ -15,12 +15,26 @@
 * Hashes like MD5 and SHA1 are often available to users to check that a download was successful 
 * Encryption can be used to prevent people from accessing files
 
-<img width="1224" height="681" alt="image" src="https://github.com/user-attachments/assets/96e0fc5f-bbef-4cab-9a7e-8f530aeb8625" />
-
 **Different items to Access Control**
 * Network Access - Must be restricted, protected, and monitored
 * System Access - Servers, printers, or any other shared device on the network
 * Data Access - Accessing and modifying files, documents, and databases. Data should be restricted, protected, and monitored
+
+<img width="1224" height="681" alt="image" src="https://github.com/user-attachments/assets/96e0fc5f-bbef-4cab-9a7e-8f530aeb8625" />
+
+**Access Control Strategies**
+* DAC
+**  Discretionary Access Control
+** “You specifically”
+* MAC
+* Mandatory Access Control
+* “Government said so”
+* RBAC
+* Role Based Access Control
+* “All of these jobs”
+* ABAC
+* Attribute Based Access Control
+* “Anyone doing this
 
 
 
