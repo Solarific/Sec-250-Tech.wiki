@@ -10,3 +10,8 @@
 * Data Architect - Design the methods in which the data is stored and accessed.
 * Vendor(s) - Sellers of data.
 
+**Methods for Protecting Data Integrity**
+* Checksums or hashes are the results of a hashing algorithm being usedIf a hash of a file being transmitted is the same on origin and destination, then the file hasn’t been modified in transit.
+* Hashes like MD5 and SHA1 are often available to users to check that a download was successful 
+* Encryption can be used to prevent people from accessing files
+
