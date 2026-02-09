@@ -22,6 +22,27 @@ Challenge 3: Stored XSS
 
  Now find a stored XSS. What we want to do is put a script in a place where Gruyere will serve it back to another user.
 
+We want to make a new snippet for this one 
+<img width="1008" height="517" alt="{ABC0B03F-1060-4AF5-A0CA-AD473D8D83E6}" src="https://github.com/user-attachments/assets/dfca2f91-5839-4c7d-bbda-4899785ecbfc" />
+
+I tried doing <a> link related openings but was strugguling to get it to work so instead i threw a random tag <p>(paragraph) and utilized the onmouse over to trigger the alert
+
+<img width="871" height="403" alt="{34ABCDCF-87E8-4AF7-B8C8-6124E3AAFA60}" src="https://github.com/user-attachments/assets/31512fb2-5d57-440b-85d3-ccae147f9794" />
+
+Hovering over the snippet will trigger the following
+<img width="884" height="443" alt="{6C9CF6DE-89AF-4919-B410-8AA6EC43D530}" src="https://github.com/user-attachments/assets/3c75ca35-932f-495a-a216-ab231ac421f9" />
+
+
+Challenge 4: Stored XSS via HTML Attribute
+
+ You can also do XSS by injecting a value into an HTML attribute. Inject a script by setting the color value in a profile.
+
+Using the prior challenge injection, we can do a similar alert onto the profile color by inputting the color with an endqoute, and then tossing our script in there with no tags
+
+<img width="652" height="570" alt="{9BB9272A-C4E1-407A-B869-102C2DEF9B4D}" src="https://github.com/user-attachments/assets/a8870545-d5dc-4a6e-a889-103ff56e6241" />
+![Uploading {62DD8AB6-ED86-484D-8A4C-689746CFA8E3}.png…]()
+
+
 
 
 
