@@ -40,7 +40,7 @@ Challenge 4: Stored XSS via HTML Attribute
 Using the prior challenge injection, we can do a similar alert onto the profile color by inputting the color with an endqoute, and then tossing our script in there with no tags
 
 <img width="652" height="570" alt="{9BB9272A-C4E1-407A-B869-102C2DEF9B4D}" src="https://github.com/user-attachments/assets/a8870545-d5dc-4a6e-a889-103ff56e6241" />
-![Uploading {62DD8AB6-ED86-484D-8A4C-689746CFA8E3}.png…]()
+<img width="398" height="49" alt="{9EAA046B-2A93-4D73-A248-29B6E9C46884}" src="https://github.com/user-attachments/assets/4f5c02b1-da09-4a47-9f2c-00966d2faad6" />
 
 
 
