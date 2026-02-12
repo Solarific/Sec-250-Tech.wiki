@@ -74,5 +74,9 @@ We can skip the restriction of the input field by instead utilizing the URL para
 
 <img width="905" height="105" alt="{78241127-4C09-410C-8FC8-8D212AB8A6C4}" src="https://github.com/user-attachments/assets/03279a4c-e8a7-4cd4-b9bb-fc5dff4bcb6b" />
 
+Challenge 10:
+
+You can force a user to perform an account change without their knowledge by including the deletesnippet?index=0 at the end of a link which will automatically delete one of their post without knowledge or consent 
+<img width="397" height="37" alt="{43A321B4-F910-4F35-A413-CE1D66D85C83}" src="https://github.com/user-attachments/assets/dd7fb355-1b83-4b95-87cf-dd1112ab0ee4" />
 
 
