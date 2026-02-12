@@ -66,5 +66,13 @@ We can create a new user and abuse the username input field to give a cookie for
 
 <img width="285" height="154" alt="{F56C3212-CE10-42DF-853E-A560852B4985}" src="https://github.com/user-attachments/assets/9c6d62bd-324b-47f9-8f74-9294d36a91b5" />
 
+Challenge 9: Another challenge: Since account names are limited to 16 characters, it seems that this trick would not work to log in to the actual administrator account since "administrator|admin" is 19 characters. Can you figure out how to bypass that restriction?
+
+We can skip the restriction of the input field by instead utilizing the URL parameters again to type as many characters as we want without restriction. We can utilize the saveprofile url exploit we used earlier with the combination of account creation url to make an administrator account
+
+<img width="480" height="53" alt="{7AE4C4B9-8B2D-4CEA-B56A-074DF73266F8}" src="https://github.com/user-attachments/assets/eab5d817-a72b-49e3-b078-e6584b5c4d35" />
+
+<img width="905" height="105" alt="{78241127-4C09-410C-8FC8-8D212AB8A6C4}" src="https://github.com/user-attachments/assets/03279a4c-e8a7-4cd4-b9bb-fc5dff4bcb6b" />
+
 
 
