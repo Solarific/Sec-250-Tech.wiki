@@ -42,6 +42,9 @@ Using the prior challenge injection, we can do a similar alert onto the profile 
 <img width="652" height="570" alt="{9BB9272A-C4E1-407A-B869-102C2DEF9B4D}" src="https://github.com/user-attachments/assets/a8870545-d5dc-4a6e-a889-103ff56e6241" />
 <img width="398" height="49" alt="{9EAA046B-2A93-4D73-A248-29B6E9C46884}" src="https://github.com/user-attachments/assets/4f5c02b1-da09-4a47-9f2c-00966d2faad6" />
 
+Challenge 5: Stored XSS via AJAX
+
+
 
 
 
