@@ -47,13 +47,17 @@ Due to the way the feed is stored, we can abuse span tags and qoutation marks to
 <img width="745" height="291" alt="{D4F77C16-ED59-4A50-A327-613D27764A16}" src="https://github.com/user-attachments/assets/1ef6f145-5270-4c2d-a2ec-a05d99ef0e0f" />
 <img width="661" height="488" alt="{B95BC7EC-9D7D-492F-9BB6-F8CA05FB8F67}" src="https://github.com/user-attachments/assets/d83b96d8-3f31-4690-af65-5a70b7698ad8" />
 
-Challenge 5:Reflected XSS via AJAX
+Challenge 6:Reflected XSS via AJAX
 We can inject the script at the end of a link using their UID parameters in a similar fashion to the reflection challenge. \
 
 <img width="320" height="65" alt="{1C183C6A-226A-4B4E-9F49-3E4944287FC8}" src="https://github.com/user-attachments/assets/5f204ba2-2c8c-436a-af0d-5637cab586d9" />
 
 <img width="731" height="249" alt="{2C3DF4D6-5474-43EE-B775-F609981163AF}" src="https://github.com/user-attachments/assets/12cd3bba-6834-4fc7-b440-ef1e604c6262" />
 
+Challenge 7 :
+Using their source code and URL we are able to grant ourselves admin to website directly to our user-made account
+<img width="367" height="37" alt="{0219FC88-881A-486A-B466-1CD8553E8F15}" src="https://github.com/user-attachments/assets/1bd1e70d-718c-4cf0-853c-a028cd91d44b" />
+<img width="801" height="383" alt="{BC3026B8-568B-4D8C-BD54-62A7D1B71BDE}" src="https://github.com/user-attachments/assets/76b6c008-4273-4644-b380-ed3f90d9f0f7" />
 
 
 
