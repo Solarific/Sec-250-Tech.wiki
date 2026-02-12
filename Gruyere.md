@@ -43,8 +43,16 @@ Using the prior challenge injection, we can do a similar alert onto the profile 
 <img width="398" height="49" alt="{9EAA046B-2A93-4D73-A248-29B6E9C46884}" src="https://github.com/user-attachments/assets/4f5c02b1-da09-4a47-9f2c-00966d2faad6" />
 
 Challenge 5: Stored XSS via AJAX
+Due to the way the feed is stored, we can abuse span tags and qoutation marks to run a script when the user refreshes the site 
+<img width="745" height="291" alt="{D4F77C16-ED59-4A50-A327-613D27764A16}" src="https://github.com/user-attachments/assets/1ef6f145-5270-4c2d-a2ec-a05d99ef0e0f" />
+<img width="661" height="488" alt="{B95BC7EC-9D7D-492F-9BB6-F8CA05FB8F67}" src="https://github.com/user-attachments/assets/d83b96d8-3f31-4690-af65-5a70b7698ad8" />
 
+Challenge 5:Reflected XSS via AJAX
+We can inject the script at the end of a link using their UID parameters in a similar fashion to the reflection challenge. \
 
+<img width="320" height="65" alt="{1C183C6A-226A-4B4E-9F49-3E4944287FC8}" src="https://github.com/user-attachments/assets/5f204ba2-2c8c-436a-af0d-5637cab586d9" />
+
+<img width="731" height="249" alt="{2C3DF4D6-5474-43EE-B775-F609981163AF}" src="https://github.com/user-attachments/assets/12cd3bba-6834-4fc7-b440-ef1e604c6262" />
 
 
 
