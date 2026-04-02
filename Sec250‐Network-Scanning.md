@@ -1,10 +1,10 @@
 Deliverable 1: Below, create a table with the options and descriptions of what they do. <br>
-nmap -sV -T4 -O -F --version-light 10.0.17.5-7
--sv : Version detection Attempt to discover the version number of services running on remote ports.
--O : Operating system detection
--T4 - Timing template at aggressive
--Version light - Speeds up version detection
--F Fast Scan - Only scan ports named in the nmap-services file which comes with Nmap (or nmap-protocols file for -sO).
+nmap -sV -T4 -O -F --version-light 10.0.17.5-7<br>
+-sv : Version detection Attempt to discover the version number of services running on remote ports.<br>
+-O : Operating system detection<br>
+-T4 - Timing template at aggressive<br>
+-Version light - Speeds up version detection<br>
+-F Fast Scan - Only scan ports named in the nmap-services file which comes with Nmap (or nmap-protocols file for -sO).<br>
 
 Deliverable 2: Fill out the following questions with screenshots for all of the hosts you scanned.
 10.0.17.5
