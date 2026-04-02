@@ -6,13 +6,13 @@ nmap -sV -T4 -O -F --version-light 10.0.17.5-7<br>
 -Version light - Speeds up version detection<br>
 -F Fast Scan - Only scan ports named in the nmap-services file which comes with Nmap (or nmap-protocols file for -sO).<br>
 
-Deliverable 2: Fill out the following questions with screenshots for all of the hosts you scanned.
-10.0.17.5
-<img width="546" height="322" alt="image" src="https://github.com/user-attachments/assets/5059ed46-12da-4351-849e-adc4c0807261" />
-10.0.17.6
-<img width="558" height="350" alt="image" src="https://github.com/user-attachments/assets/fee9a052-2760-41bf-803c-b74452b90c8e" />
-10.0.17.7
-<img width="540" height="309" alt="image" src="https://github.com/user-attachments/assets/b0abc287-b184-4bdc-8e86-c014dabab18d" />
+Deliverable 2: Fill out the following questions with screenshots for all of the hosts you scanned.<br>
+10.0.17.5<br>
+<img width="546" height="322" alt="image" src="https://github.com/user-attachments/assets/5059ed46-12da-4351-849e-adc4c0807261" /><br>
+10.0.17.6<br>
+<img width="558" height="350" alt="image" src="https://github.com/user-attachments/assets/fee9a052-2760-41bf-803c-b74452b90c8e" /><br>
+10.0.17.7<br>
+<img width="540" height="309" alt="image" src="https://github.com/user-attachments/assets/b0abc287-b184-4bdc-8e86-c014dabab18d" /><br>
 
 What is the IP?
 10.0.17.5
