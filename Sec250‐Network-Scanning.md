@@ -1,4 +1,4 @@
-Deliverable 1: Below, create a table with the options and descriptions of what they do. </b>
+Deliverable 1: Below, create a table with the options and descriptions of what they do. <b>
 nmap -sV -T4 -O -F --version-light 10.0.17.5-7
 -sv : Version detection Attempt to discover the version number of services running on remote ports.
 -O : Operating system detection
