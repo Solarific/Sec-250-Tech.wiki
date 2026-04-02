@@ -14,10 +14,10 @@ Deliverable 2: Fill out the following questions with screenshots for all of the 
 10.0.17.7<br>
 <img width="540" height="309" alt="image" src="https://github.com/user-attachments/assets/b0abc287-b184-4bdc-8e86-c014dabab18d" /><br>
 
-What is the IP?
-10.0.17.5
-10.0.17.6
-10.0.17.7
+What is the IP?<br>
+ - 10.0.17.5
+ - 10.0.17.6
+ - 10.0.17.7
 
 What ports were open?
 10.0.17.5 - Ports 22 TCP
