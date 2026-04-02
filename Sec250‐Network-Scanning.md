@@ -33,7 +33,7 @@ nmap -sV -T4 -O -F --version-light 10.0.17.5-7<br>
 All are running: <br>
 <img width="584" height="37" alt="image" src="https://github.com/user-attachments/assets/c1c0c8e6-1c0c-4e3c-b8b8-f541e7a13d51" />
 
-#How many filtered ports were there? How many closed ports were there?
+# How many filtered ports were there? How many closed ports were there?
 
  - 10.0.17.5 
 <img width="205" height="213" alt="image" src="https://github.com/user-attachments/assets/187db9d0-749a-4d92-8ef0-102e91fffea5" />
