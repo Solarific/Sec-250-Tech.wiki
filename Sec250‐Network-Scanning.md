@@ -75,19 +75,20 @@ Nmap scanning is very loud and notifies everyone on the network of packets being
 
 Deliverable 5: Research & Reflection
 From what you saw, what do you believe are the top 3 security risks on the scanned systems? How would you begin to address these vulnerabilities?
-All of them are 3 versions behind of the current version of linux. Running on linux 4.0/5 as opposed to the current 7.0. They can be easily upgraded in order to patch vulnerabilities. 
-Debian ⅗ have been known to have vulnerabilities that have been exposed within them, and should be patched or updated. 
-All of them have port 22 open, leaving port 22 open and reachable is still a wide attack surface. Fix: Restrict access with firewall rules to specific source IPs or a management VLAN only
+ - All of them are 3 versions behind of the current version of linux. Running on linux 4.0/5 as opposed to the current 7.0. They can be easily upgraded in order to patch vulnerabilities. 
+ - Debian ⅗ have been known to have vulnerabilities that have been exposed within them, and should be patched or updated. 
+ - All of them have port 22 open, leaving port 22 open and reachable is still a wide attack surface. Fix: Restrict access with firewall rules to specific source IPs or a management VLAN only
 
 How does network scanning help both attackers and defenders? What does this tell you about regular security audits?
-Attackers are able to see ports that they may be able to penetrate with malicious intent, on the flip side defenders can realize these ports are open with scanning and set up rules that defend machines. This means that regular security audits are important for risk management. 
+ - Attackers are able to see ports that they may be able to penetrate with malicious intent, on the flip side defenders can realize these ports are open with scanning and set up rules that defend machines. This means that regular security audits are important for risk management. 
 
 What are the key differences between “Quick scan plus” and “Intense scan plus UDP”, and when would you use each in a real world scenario?
-Quick scan plus does the most common 100 tcp ports while intense does the top 1000 most common tcp ports AND udp ports.
+ - Quick scan plus does the most common 100 tcp ports while intense does the top 1000 most common tcp ports AND udp ports.
+ - Quick, as the name implies, is a good start for when you need to get a scan fast and maybe time is a constraint. Intense is useful when doing a company wide network audit and want a full read of the land
 
-Quick, as the name implies, is a good start for when you need to get a scan fast and maybe time is a constraint. Intense is useful when doing a company wide network audit and want a full read of the land
 Why do you think some ports show as “filtered” instead of “open” or “closed”? What does this tell you about network configuration?
-Open is when a port responds back such as SYN-ACK, closed is when it responds with a RST or FIN, and Filtered means there was no response at all, meaning something is blocking it thus its filtered. 
+- Open is when a port responds back such as SYN-ACK, closed is when it responds with a RST or FIN, and Filtered means there was no response at all, meaning something is blocking it thus its filtered. 
+
 Why is it important to only scan networks and systems you have permission to scan? What could be the consequences of doing so unauthorized?
-Generating thousands of packets on a network may affect traffic and network architecture and potentially cause damage by crashing systems or activating an incident response. 
+- Generating thousands of packets on a network may affect traffic and network architecture and potentially cause damage by crashing systems or activating an incident response. 
 
